@@ -1,0 +1,6 @@
+{
+  "name": "KiraayaMate",
+  "description": "Shared hostel and flat expense splitter, debt simplifier, and utility spike tracker for students and young professionals in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
